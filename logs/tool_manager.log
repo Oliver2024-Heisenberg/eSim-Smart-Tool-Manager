@@ -1,0 +1,31 @@
+2026-11-22 14:24:27,457 - INFO - Tool Manager started
+2026-11-22 14:24:33,763 - INFO - Python detected: Python 3.15.2 (C:\Users\Oliver Antony F\AppData\Local\Microsoft\WindowsApps\python.EXE)
+2026-11-22 14:24:33,808 - INFO - Git detected: git version 2.56.1.windows.1 (C:\Program Files\Git\cmd\git.EXE)
+2026-11-22 14:24:33,810 - INFO - KiCad not detected
+2026-11-22 14:24:33,813 - INFO - ngspice not detected
+2026-11-22 14:24:42,776 - INFO - Python detected: Python 3.15.2 (C:\Users\Oliver Antony F\AppData\Local\Microsoft\WindowsApps\python.EXE)
+2026-11-22 14:24:42,815 - INFO - Git detected: git version 2.56.1.windows.1 (C:\Program Files\Git\cmd\git.EXE)
+2026-11-22 14:24:42,817 - INFO - KiCad not detected
+2026-11-22 14:24:42,820 - INFO - ngspice not detected
+2026-11-22 14:24:55,527 - INFO - Python detected: Python 3.15.2 (C:\Users\Oliver Antony F\AppData\Local\Microsoft\WindowsApps\python.EXE)
+2026-11-22 14:24:55,567 - INFO - Git detected: git version 2.56.1.windows.1 (C:\Program Files\Git\cmd\git.EXE)
+2026-11-22 14:24:55,569 - INFO - KiCad not detected
+2026-11-22 14:24:55,571 - INFO - ngspice not detected
+2026-11-22 14:31:16,812 - INFO - Tool Manager closed
+2026-11-22 14:41:29,393 - INFO - Tool Manager started
+2026-11-22 14:41:32,404 - INFO - Python detected: Python 3.15.2 (C:\Users\Oliver Antony F\AppData\Local\Microsoft\WindowsApps\python.EXE)
+2026-11-22 14:41:32,442 - INFO - Git detected: git version 2.56.1.windows.1 (C:\Program Files\Git\cmd\git.EXE)
+2026-11-22 14:41:32,864 - INFO - KiCad detected: 10.0.8 (C:\Users\Oliver Antony F\AppData\Local\Programs\KiCad\10.0\bin\kicad-cli.exe)
+2026-11-22 14:41:32,870 - INFO - ngspice not detected
+2026-11-22 14:43:07,116 - INFO - Python detected: Python 3.15.2 (C:\Users\Oliver Antony F\AppData\Local\Microsoft\WindowsApps\python.EXE)
+2026-11-22 14:43:07,154 - INFO - Git detected: git version 2.56.1.windows.1 (C:\Program Files\Git\cmd\git.EXE)
+2026-11-22 14:43:07,318 - INFO - KiCad detected: 10.0.8 (C:\Users\Oliver Antony F\AppData\Local\Programs\KiCad\10.0\bin\kicad-cli.exe)
+2026-11-22 14:43:07,320 - INFO - ngspice not detected
+2026-11-22 14:43:32,913 - INFO - Manual installation advised for ngspice
+2026-11-22 14:44:31,730 - INFO - Dependency check: missing=['numpy', 'matplotlib', 'PyQt5']
+2026-11-22 14:44:47,678 - INFO - Python detected: Python 3.15.2 (C:\Users\Oliver Antony F\AppData\Local\Microsoft\WindowsApps\python.EXE)
+2026-11-22 14:44:47,723 - INFO - Git detected: git version 2.56.1.windows.1 (C:\Program Files\Git\cmd\git.EXE)
+2026-11-22 14:44:47,929 - INFO - KiCad detected: 10.0.8 (C:\Users\Oliver Antony F\AppData\Local\Programs\KiCad\10.0\bin\kicad-cli.exe)
+2026-11-22 14:44:47,938 - INFO - ngspice not detected
+2026-11-22 14:44:47,948 - INFO - Report saved
+2026-11-22 14:46:58,741 - INFO - Tool Manager closed
